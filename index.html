@@ -1,88 +1,194 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
- <meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>MxM</title>
+    <title>MxM</title>
 
     <link rel="icon" id="favicon" type="image/png" href="frame1.png">
-    <link rel="stylesheet"  href="cssmlove.css">
-
+    <link rel="stylesheet" href="cssmlove.css">
 </head>
-
-<script>
-const frames = ["frame1.png", "frame2.png", "frame3.png", "frame2.png"  ]
-let i = 0;
-
-setInterval(() => {
-    document.getElementById("favicon").href = frames[i];
-    i = (i + 1) % frames.length;
-}, 200);
-</script>
 
 <body>
 
+    <header>
+        <h3>MxM</h3>
+    </header>
 
-
-
-
-
-
-
-
-
-
-
-
-
-<button id="boton-musica" onclick="abrirMusica()">
-    <img src="music.jpg" alt="Music player button with a centered musical note icon on a plain, softly colored webpage background. The button opens the audio player and the overall mood is calm and welcoming.">
-</button>
-
-
-<div id="reproductor">
-
-    <h3>ℳ ˚⊹ ꒱</h3>
-
-
-    <img id="portada" src="portada1.jpg" alt="Portada">
-
-    <p id="nombre-cancion">Canción 1</p>
-
-
-    <audio id="audio"></audio>
-
-
-    <div class="controles">
-        <button onclick="anterior()">⏮</button>
-        <button onclick="pausar()">⏯</button>
-        <button onclick="siguiente()">⏭</button>
-    </div>
-
-
-    <div class="volumen">
-        <label for="control-volumen"> Volumen</label>
-
-        <input
-            id="control-volumen"
-            type="range"
-            min="0"
-            max="100"
-            value="40"
-            oninput="cambiarVolumen(this.value)"
-        >
-    </div>
-
-
-    <button class="cerrar" onclick="abrirMusica()">
-        Cerrar 
+    <button id="boton-musica" onclick="abrirMusica()" aria-label="Abrir reproductor de música">
+        <img src="music.png" alt="Música">
     </button>
 
-</div>
+    <div id="reproductor">
+        <h3>ℳ ˚⊹ ꒱</h3>
 
+        <img id="portada" src="portada1.jpg" alt="Portada">
 
-<script src="musica.js"></script>
+        <p id="nombre-cancion">canción 1</p>
+
+        <audio id="audio"></audio>
+
+        <div class="controles">
+            <button onclick="anterior()">✦.─</button>
+            <button onclick="pausar()">:꣓</button>
+            <button onclick="siguiente()">─.✦</button>
+        </div>
+
+        <div class="volumen">
+            <label for="control-volumen">˚₊‧꒰ა 𝑣𝑜𝑙𝑢𝑚𝑒𝑛 ໒꒱ ‧₊˚</label>
+
+            <input
+                id="control-volumen"
+                type="range"
+                min="0"
+                max="100"
+                value="40"
+                oninput="cambiarVolumen(this.value)"
+            >
+        </div>
+
+        <button class="cerrar" onclick="abrirMusica()">
+            ⡞⠳⣄⣀⣠⠞⢷ ֹ۪
+        </button>
+    </div>
+
+    <main>
+        <h1>Bienvenido a mi mundo</h1>
+
+        <p class="subtitulo">TE AMO</p>
+
+        <section id="carta">
+
+            <h2>Para Melissa ❤️</h2>
+
+            <p>ola mamorico,</p>
+
+            <p>Siéndote honesto, no tengo planeado nada de lo que escribiré a continuación y será todo un mejunje de cosas que se me vengan a la mente. Y siento que eso será lo bonito de esta cartita, que no lo planeo, que todo lo que te diré sale directo de mi corazón, que serán todas ideas mezcladas y sin orden y que, pese a eso, me entenderás porque te dejé observarme tan de cerca, tan al descubierto. Sé que entenderás qué es lo que intento decirte, que te darás cuenta de qué intento expresar con esta humilde cartita.</p>
+
+            <p>Y sabes, me pone tan feliz eso. Me pone tan feliz saber que le confié tanto a una sola persona, a una desconocida, porque después de todo sos eso, amor, una desconocida. O más bien eras, porque no sos mi familiar, no sos amiga cercana de un amigo ni amiga de la familia. No eras nadie en mi vida hasta hace unos meses. No existías en mi consciencia, o sí existías, pero no sabía que eras tú. No sabía que eras tú esa chica que con tanta calidez y delicadeza trataría a mi corazoncito.</p>
+
+            <p>Y es que, si me pongo a pensarlo, me parece increíble cómo una persona puede pasar de ser alguien que no conocías de nada a convertirse en alguien a quien le querés contar hasta el más mínimo detalle de tu día. Alguien a quien buscás entre tus pensamientos sin darte cuenta, alguien que aparece en tu cabeza cuando escuchás una canción bonita, cuando ves algo que te gustaría compartir o cuando simplemente te quedás quieto, sin hacer nada, y tu mente decide irse a ese lugar donde estás vos.</p>
+
+            <p>Y eso es lo más loco de todo esto, que de a poquito y juntitos estamos formando algo tan nuestro, algo que hace unos meses ni siquiera podía imaginar que existiría. Sé que aún pasó poco tiempo desde que empezamos, que ni siquiera pasó un año desde que nos conocemos, pero aun así estoy tan seguro de todo lo que quiero contigo.</p>
+
+            <p>Es extraño, ¿sabés? Porque hay cosas para las que uno necesita muchísimo tiempo para estar seguro, pero después llegás vos y me descubro teniendo tantas ganas de compartir cosas contigo que ni siquiera sé por dónde empezar a enumerarlas. No sé qué nos deparará el futuro ni todas las cosas que nos quedan por vivir, descubrir o aprender el uno del otro, pero si hay algo que tengo clarito es que quiero descubrirlas con vos. Quiero seguir conociéndote incluso cuando crea que ya conozco todas tus manías, quiero descubrir nuevas formas tuyas de sonreír, nuevas cosas que te hagan feliz, nuevas historias que todavía no me contaste y hasta esos pequeños detalles de vos que quizás ni siquiera notes, pero que yo terminaría guardando en mi memoria por el simple hecho de venir de vos.</p>
+
+            <p>No sabés las ganas que tengo de volver a verte, de decirte todas las cosas lindas que me ahorro por chat y escupírtelas en la cara, de llenarte de besos, de abrazarte y que te sientas segura en mis brazos, de agarrarte la mano y caminar juntitos de nuevo, olvidándonos de nuestro alrededor, solo pensando en el otro.</p>
+
+            <p>Quiero volver a tenerte cerquita, mirarte y pensar que, entre tantas personas que existen en este mundo tan inmenso, tuve la suerte de coincidir precisamente con vos. Y no sabés cuánto me gusta esa idea, la de haber coincidido, la de que nuestras vidas, que antes iban por caminos completamente distintos, hayan terminado encontrándose de alguna manera. Porque antes de conocerte, yo no sabía de todas las cosas bonitas que me ibas a hacer sentir, no sabía que iba a existir una Melissa capaz de provocarme tantas sonrisas con un simple mensajito, ni que iba a terminar escribiendo semejantes cartotas porque mi corazón no encuentra una forma de quedarse callado cuando se trata de vos jejeje.</p>
+
+            <p>Y quiero que cuando volvamos a vernos podamos disfrutar de esas pequeñas cosas que, aunque parezcan insignificantes, para mí significan un montón. Caminar juntos, mirarnos, agarrarnos de la mano, abrazarnos sin tener que pensar en cuánto falta para volver a hacerlo. Poder mirarte a los ojos mientras te digo alguna de esas cosas lindas que me guardo por chat y ver cómo reaccionás. Quiero tener esos recuerdos que después, cuando volvamos a estar lejos, pueda traer a mi memoria y recordar con una sonrisa.</p>
+
+            <p>Y sí, también pienso en esas cosas que todavía no sabemos, en cuánto falta por conocernos, en si te gustaré o no, si esos labios se derretirán en los míos o los míos en el suyo. Y me parece tan bonito que, incluso con todas esas dudas y todas las cosas que nos quedan por descubrir, siga teniendo tantas ganas de vivirlo todo con vos, a nuestro ritmo, sin necesidad de adelantarnos a nada.</p>
+
+            <p>Y que cuando toque el momento de despedirnos, podamos sentirnos tranquilos porque al día siguiente será un día más para vernos, hablarnos, conocernos y sentirnos cerquita jejeje. Aunque, siendo sincero, seguramente igual me cueste despedirme de vos y termine queriendo robarte cinco minutos más, un abrazo más o una última oportunidad de agarrarte de la mano, porque nunca parece suficiente cuando se trata de estar a tu lado.</p>
+
+            <p>Dios, no sabés cuánto te amo, mamorico. No sé cómo explicarte este sentimiento, no sé cómo explicarte esta solemne sinfonía silenciosa que mi mente agudiza en mi cabeza y que pasa una y otra vez cada vez que te pienso. Que pienso en lo lejos que estás y lo triste que me pongo a veces pensando en eso.</p>
+
+            <p>Es que a veces me gustaría poder meter todos estos sentimientos en una caja, abrirla delante tuyo y decirte: «Mirá, amor, mirá todo esto que provocás en mí, mirá todas estas cosas que pasan por mi cabeza cuando te pienso, mirá todas las sonrisas que me sacás sin siquiera estar presente, mirá todo el cariño que se me acumula en el pecho cuando me acuerdo de vos». Porque siento que, si pudieras ver aunque fuera un pedacito de todo lo que pasa dentro de mí cuando pienso en vos, entenderías un poquito mejor por qué me cuesta tanto explicarte lo mucho que te amo.</p>
+
+            <p>Pero eso no significa que no sea feliz, porque la distancia contigo es lo de menos. Porque contigo todo se siente tan cercano, contigo no hay mar que nos separe. O por lo menos es así como me siento yo, porque desconozco cómo te sentís vos en esta relación.</p>
+
+            <p>Yo no sé cómo te sentís, si te sentís cómoda o no, pero por ahora confiaré en lo que me decís, en todos los te amo, en todas las veces que me dijiste que soy el amor de tu vida, en todo lo que me propusiste, en todas esas ideas al aire que soltaste, seguramente sin sentirlas como yo.</p>
+
+            <p>Porque cada promesa sin pensar, cada oración suelta al aire, aunque no la hayas pensado demasiado, a mí me dio para reflexionar, pensar y apreciar cada una. Quizás vos no te des cuenta de cuánto pueden significar para mí ciertas palabras tuyas, de cómo puedo quedarme pensando en algo que me dijiste hace días y volver a sonreír por ello. Quizás para vos algunas de esas cosas sean simplemente palabras bonitas que salen en un momento lindo, pero yo las guardo, amor. Las guardo porque vienen de vos, porque me gusta recordarlas y porque, de alguna manera, hacen que la distancia se sienta un poquito menos grande.</p>
+
+            <p>Así que sí, por el momento confiaré en que sentís lo mismo que yo, que te sentís cómoda, que me amás y que este texto que te estoy escribiendo lo sientas con el cariño con que mis dedos tocan cada tecla.</p>
+
+            <p>Y también quiero que sepas que, aunque a veces me cueste entender algunas cosas o no sepa exactamente cómo te sentís, me gustaría que siempre pudiéramos hablar de ello. Quiero que tengas la confianza de decirme lo que sentís, lo que te gusta, lo que te preocupa o cualquier cosa que tengas guardada. Porque no quiero solamente ser alguien que te diga cosas bonitas, amor, también quiero ser alguien con quien puedas ser vos misma, alguien con quien te sientas escuchada, comprendida y querida tal como sos.</p>
+
+            <p>Te amo mucho, Melissa, y un solo texto es completamente incapaz de expresar todo este amor en su totalidad, pero pese a eso intento expresar todo lo que pueda: cada pensamiento, cada sentimiento, cada vez que te digo te amo. Y es que cada vez que te lo digo siento que estoy intentando explicarte algo que es muchísimo más grande que esas dos palabras, algo que no cabe del todo en una frase, por más veces que la repita.</p>
+
+            <p>Dios, hay una idea que no se me sale de la cabeza y es el hecho de agarrarnos las manos.</p>
+
+            <p>Es que quizá para vos sea algo tan básico y simple, pero para mí es una muestra de afecto tan, pero tan grande que no te podés imaginar todo lo que significa para mí. No sé, amor, hay algo en ese gesto que me hace sentir tantas cosas bonitas que ni siquiera sé por dónde empezar a explicártelo. Es como si, por un ratito, todas esas cosas que a veces me cuesta expresar con palabras pudieran entenderse sin necesidad de decir absolutamente nada.</p>
+
+            <p>Es que, Dios, cómo amo tus cálidas manos agarrando las mías, tan suaves, tan delicadas, y cómo jugás con mi mano jejej. Me encanta pensar en ese momento en el que nuestras manos se encuentran y puedo sentir que estamos ahí, juntitos, compartiendo algo tan sencillo y tan nuestro. No hace falta que estemos haciendo algo extraordinario, no hace falta que estemos en un lugar precioso ni que pase algo digno de recordar toda la vida. A veces me basta con imaginarme caminando a tu lado, sintiendo tu mano entre la mía, sabiendo que sos vos la que está ahí conmigo.</p>
+
+            <p>Y creo que eso es lo que más me gusta de esas pequeñas muestras de cariño, que no necesitan ser enormes para significar un mundo entero. Que a veces un gesto tan simple puede quedarse guardado en el corazón durante muchísimo tiempo. Y yo quiero guardar muchos de esos momentos con vos, amor, quiero que nuestras manos se encuentren tantas veces que agarrarnos de ellas termine siendo una de esas costumbres bonitas que nos salen sin pensar.</p>
+
+            <p>Y cuando me sueltes, suplicarte para volver a agarrarnos las manos jejeje. Porque sí, seguramente sea capaz de soltarte un rato y al segundo estar buscando de nuevo tu mano, como si la mía hubiera decidido por su cuenta que le gusta demasiado estar con la tuya jejeje.</p>
+
+            <p>Dios, te amo tanto, Melissante, a todo. Te amo mucho, amor, y no te imaginás cuánto te adoro. Te amo como no te imaginás.</p>
+
+            <p>Y ¿sabés qué es algo que me parece muy bonito de todo esto? Que antes de conocerte yo no sabía que iba a terminar sintiendo todo esto por vos. No sabía que una persona que al principio era completamente desconocida iba a convertirse en alguien a quien tendría tantas ganas de abrazar, cuidar, escuchar y conocer. No sabía que iba a encontrar tanta ternura en tus palabras, tanta calidez en tu forma de tratarme y tantas ganas de compartir mi mundo con alguien.</p>
+
+            <p>Y ahora que estás en mi vida, me hace ilusión pensar en todas las cosas que todavía nos quedan por descubrir. Las conversaciones que todavía no tuvimos, las risas que todavía no compartimos, las veces que nos quedaremos hablando de cualquier tontería y terminaremos riéndonos sin saber muy bien por qué. Todas esas pequeñas historias que todavía no existen, pero que algún día podrían convertirse en recuerdos nuestros.</p>
+
+            <p>Porque yo no quiero quererte solamente en los momentos bonitos, cuando todo es fácil y nos sobran las palabras. También quiero aprender a entenderte en los días en los que estés cansada, en los que no tengas tantas ganas de hablar o en los que simplemente necesites un poco de tranquilidad. Quiero conocerte en todas tus versiones, no solamente en las que vos creas que son más bonitas. Quiero que podamos seguir descubriéndonos sin tener que fingir que somos perfectos, porque para mí conocerte de verdad también significa aprender de esas pequeñas cosas que nos hacen diferentes.</p>
+
+            <p>TE AMO MELISSA, de verdad lo hago. Te amo como no hay igual, pero no importa cuánto te lo diga, yo sé que en tu mente no hay dimensión para la magnitud de este amor y sé que jamás me amarás como yo, pero eso no me importa, porque yo te amo tanto que me da igual si me amás menos.</p>
+
+            <p>Aunque, si te soy sincero, tampoco espero que sientas las cosas exactamente como las siento yo. No creo que dos personas tengan que vivir un sentimiento de la misma manera para que sea bonito y verdadero. Yo simplemente quiero que podamos querernos a nuestra manera, que podamos seguir conociéndonos y que, cuando te diga que te amo, puedas sentir todo el cariño que intento poner en esas palabras.</p>
+
+            <p>Yo solo quiero tenerte a mi lado, amor, y con eso soy la persona más feliz del mundo.</p>
+
+            <p>Y si algún día te preguntás qué es lo que tanto me gusta de vos, seguramente me quede un buen rato intentando responderte, porque no sabría elegir una sola cosa. Te hablaría de tu forma de tratarme, de lo bonito que se siente compartir mis pensamientos con vos, de las ganas que me dan de volver a verte, de tus manos, de tus palabras y de todas esas cosas que quizás para vos sean normales, pero que para mí tienen algo especial simplemente porque vienen de vos.</p>
+
+            <p>Y seguramente, después de decirte un montón de cosas, terminaría dándome cuenta de que todavía me quedan muchísimas más por decirte jejeje. Porque así soy cuando se trata de vos, empiezo intentando explicar una cosa y termino queriendo contarte el mundo entero.</p>
+
+            <p>Así que supongo que tendré que seguir escribiéndote cartitas, mamorico. Seguir buscando palabras, aunque ninguna me parezca suficiente, y seguir intentando explicarte este sentimiento tan bonito que me provocás. Y aunque nunca consiga ponerlo todo en un texto, espero que puedas encontrar un pedacito de mi corazón en cada palabra que te escriba.</p>
+
+            <p>Porque si algo tengo clarito es que me hace muy feliz haberte conocido, que me hace feliz poder llamarte amor y que me hace muchísima ilusión todo lo que todavía nos queda por vivir juntos.</p>
+
+            <p>Y mirá vos, mamorico, al final terminé escribiendo un montón de cosas que ni siquiera sabía que tenía tantas ganas de decirte. Supongo que eso pasa cuando pienso en vos, que empiezo con una cosa y termino queriendo contarte el mundo entero. Y aun así, después de tantas palabras, siento que me sigo quedando corto.</p>
+
+            <p>Pero bueno, supongo que tendré que seguir escribiéndote cartas, porque si hay algo que nunca me va a faltar son ganas de recordarte lo mucho que te amo. jejeje ❤️</p>
+
+            <p>te amo amor...</p>
+
+        </section>
+
+        <div id="candado-final">
+            <button id="boton-candado" aria-label="Abrir candado">🔒︎</button>
+
+            <div id="zona-candado" hidden>
+                <h2>ﾐ　･ꪷω･ꪰ ;,</h2>
+
+                <img id="gif-candado" src="candado-cerrado.png" alt="Candado">
+
+                <p>Pone mi contacto fisico favjeje</p>
+
+                <form id="formulario-candado">
+                    <input
+                        type="password"
+                        id="palabra-secreta"
+                        placeholder="dale apurate o ke no me keres ahhh..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit">Desbloquearjeje</button>
+                </form>
+
+                <p id="mensaje-candado" aria-live="polite"></p>
+
+                <button id="boton-continuar" hidden>
+                    Mas te valee...(𖠂_𖠂)
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const frames = [
+            "frame1.png",
+            "frame2.png",
+            "frame3.png",
+            "frame2.png"
+        ];
+
+        let i = 0;
+
+        setInterval(() => {
+            document.getElementById("favicon").href = frames[i];
+            i = (i + 1) % frames.length;
+        }, 200);
+    </script>
+
+    <script src="musica.js"></script>
+    <script src="candado.js"></script>
+
 </body>
 </html>

@@ -2,19 +2,19 @@
 
 const canciones = [
     {
-        nombre: "Canción 1",
-        archivo: "musica1.mp3",
-        portada: "portada1.jpg"
+        nombre: "Quédate - ataquemos",
+        archivo: "Quédate - ataquemos.mp3",
+        portada: "Quedate.jpg"
     },
     {
-        nombre: "Canción 2",
-        archivo: "musica2.mp3",
-        portada: "portada2.jpg"
+        nombre: "CUCO - Lo Que Siento",
+        archivo: "CUCO-Lo-Que-Siento.mp3",
+        portada: "loquesiento.jpg"
     },
     {
-        nombre: "Canción 3",
-        archivo: "musica3.mp3",
-        portada: "portada3.jpg"
+        nombre: "Malcolm Todd - Attention",
+        archivo: "Malcolm-Todd-Attention.mp3",
+        portada: "Attention.webp"
     }
 ];
 
