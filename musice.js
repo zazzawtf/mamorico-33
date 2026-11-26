@@ -6,12 +6,12 @@
     },
     {
         nombre: "Cariño - The Marías",
-        archivo: "The-Marías-Cariño.mp3",
-        portada: "cariño.webp"
+        archivo: "The-Marías-Cariño.mp3",
+        portada: "cariño.webp"
     },
     {
         nombre: "Labios Rotos - Zoé",
-        archivo: "Zoé-Labios-Rotos.mp3",
+        archivo: "Zoé-Labios-Rotos.mp3",
         portada: "labiosrotos.webp"
     }
 ];

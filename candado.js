@@ -13,7 +13,7 @@ const mensajeCandado = document.getElementById("mensaje-candado");
 const botonContinuar = document.getElementById("boton-continuar");
 const gifCandado = document.getElementById("gif-candado");
 
-const palabraCorrecta = "agarrarse la mano";
+const palabraCorrecta = "blanco";
 const paginaDestino = "pt2.html";
 
 // Mostrar u ocultar el formulario

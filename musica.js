@@ -3,7 +3,7 @@
 const canciones = [
     {
         nombre: "Quédate - ataquemos",
-        archivo: "Quédate - ataquemos.mp3",
+        archivo: "fp.mp3",
         portada: "Quedate.jpg"
     },
     {
